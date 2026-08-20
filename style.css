@@ -1,0 +1,65 @@
+body{
+    background-image: url("./images/steel.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+.rat{
+    border: 1px solid white;
+    background-color: white;
+    display: flex;
+}
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 200px;
+    text-shadow: 0px 0px 0px #240144;
+    
+}
+.h3{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 13px;
+    text-shadow: none;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 12px;
+    margin-top: 30px;
+    margin-left: 150px;
+}
+button{
+    background-color: transparent;
+    border: 2px solid black;
+    height: 45px;
+    padding: 5px 10px;
+    margin-top: 15px;
+    margin-left: 150px;
+    cursor: pointer;
+    color: black;
+}
+.space{
+    text-align: center;
+    color: white;
+}
+h1{
+    font-family: sans-serif;
+    font-size: 65px;
+    margin-top: 205px;
+}
+.space p{
+    font-family: sans-serif;
+    font-size: 16px;
+    margin-top: -30px;
+}
+.our{
+    border: 2px solid white;
+    color: white;
+    width: 250px;
+    margin-right: 100px ;
+    margin-top: 30px;
+}
